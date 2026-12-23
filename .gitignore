@@ -1,0 +1,36 @@
+# Python / Backend
+backend/.venv/
+backend/**/__pycache__/
+backend/*.pyc
+backend/**/*.pyc
+backend/build_sidecar/
+.pytest_cache/
+backend/.pytest_cache/
+backend/storage/*
+!backend/storage/.gitkeep
+
+# Environment secrets & signing keys
+.env
+backend/.env
+frontend/.env.local
+*.env.local
+*.key
+*.sig
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/*.tsbuildinfo
+
+# Tauri build outputs & bundled sidecar binaries
+frontend/src-tauri/target/
+frontend/src-tauri/binaries/
+frontend/src-tauri/gen/
+frontend/src-tauri/app-icon.png
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
